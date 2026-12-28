@@ -182,7 +182,8 @@ somewhere to plug in.
 
 ## Known limitations (it's a prototype)
 
-- Category mapping is keyword-based and will sometimes mis-tag a story.
+- Topics come from each school's own label when it has one, then from keywords in
+  the title and summary (`_TOPIC_RULES` in `scraper.py`), so some are mis-tagged.
 - The featured story reacts to the current school/topic/search filters (see
   `db.get_featured`), preferring an editorially-flagged story within the
   filtered set and falling back to the most recent match (see Date handling

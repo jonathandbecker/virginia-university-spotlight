@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T21:20:48+00:00",
+ "updated_at": "2026-12-28T21:25:23+00:00",
  "stories": [
   {
    "institution": "JMU",
@@ -7,11 +7,11 @@
    "url": "https://www.jmu.edu/news/2026/12/27-dukes-take-over-fenway.shtml",
    "summary": "JMU Nation filled the home of the Boston Red Sox for the 2026 Wasabi Fenway Bowl, bringing Purple Pride, unforgettable energy and plenty of cheers.",
    "image_url": "https://www.jmu.edu/_images/news/2026/fenway-bowl-selects-streamers.jpeg",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-12-27T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -19,11 +19,11 @@
    "url": "https://www.radford.edu/news/2026/students-as-comms-consultants.html",
    "summary": "Students became participants in the newly created New River Valley Media Consulting Collaborative.",
    "image_url": "https://www.radford.edu/news/_images/2026/bosworth-og.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-21T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -35,7 +35,7 @@
    "published_at": "2026-12-20T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -43,11 +43,11 @@
    "url": "https://www.radford.edu/news/2026/highlanders-in-the-news-week-of-dec-12-2026.html",
    "summary": "Nurse practitioner Farrah Vaughn ’98 joins a newly opened Wythe County cardiology clinic; Cardinal News looks at Radford’s Emergency Services program; and Winter Commencement 2026 goes into the books.",
    "image_url": "https://www.radford.edu/news/_images/2026/hitn-12-12-26-og.jpg",
-   "category": "Student Life",
+   "category": "Health & Medicine",
    "published_at": "2026-12-19T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -59,7 +59,7 @@
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": true,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -71,7 +71,7 @@
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -83,7 +83,7 @@
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -91,11 +91,11 @@
    "url": "https://news.vt.edu/articles/2026/11/science-vijayan-woteki-ds-faculty-fellow.html",
    "summary": "",
    "image_url": "https://news.vt.edu/content/dam/news_vt_edu/articles/2023/01/Sujith%20Vijayan%201.jpg.transform/s-medium/image.jpg",
-   "category": "Academics",
+   "category": "Research",
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -107,7 +107,7 @@
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -115,11 +115,11 @@
    "url": "https://www.gmu.edu/news/2026-12/george-mason-brings-its-vision-innovation-global-stage-ces-2027",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-12/261124909_copy.jpeg?itok=t3D0CyFk",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -127,11 +127,11 @@
    "url": "https://www.gmu.edu/news/2026-12/george-mason-winter-graduates-urged-find-their-north-star",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-12/winter-2026-graduation-thumbnail-mace-procession.jpg?itok=BIes831t",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -139,11 +139,11 @@
    "url": "https://www.gmu.edu/news/2026-12/winter-graduation-pictures",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-12/winter-2026-graduation-thumbnail-diploma-cheer.jpg?itok=wJSoCWnR",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -151,11 +151,11 @@
    "url": "https://www.radford.edu/news/2026/winter-card.html",
    "summary": "Radford University students demonstrated excellence and innovative thinking over a wide range of subjects at the eighth annual Winter CARD Dec. 1-3.",
    "image_url": "https://www.radford.edu/news/_images/2026/winter-card-og.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -163,11 +163,11 @@
    "url": "https://www.vmi.edu/vmi-holds-december-ceremonies-2/",
    "summary": "VMI celebrated the latest cadets to complete their leadership journeys on post and earn military rank and join the proud alumni family.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/12/DecemberGraduation2027HLM051-copy.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-17T20:17:18+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -175,11 +175,11 @@
    "url": "https://www.umw.edu/news/2026/12/17/warm-up-this-winter-with-reads-by-mary-washington-alumni-and-faculty-authors/",
    "summary": "‘Tis the season to add new books by University of Mary Washington alumni and faculty to your winter reading list, with genres that span academic study, historical nonfiction, self-help, humor, literary fiction, young-adult and children’s literature.Alumni Publications In the Eye of the Animal: Zoological Imagination in Ancient ChristianityPatricia Cox Miller ’69 Miller, a professor",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/12/Winter-Reads-News-Release.jpg",
-   "category": "Academics",
+   "category": "Arts & Culture",
    "published_at": "2026-12-17T16:21:08+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -191,7 +191,7 @@
    "published_at": "2026-12-17T10:09:34-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -199,11 +199,11 @@
    "url": "https://www.gmu.edu/news/2026-12/retro-mason-vernon-smith-wins-nobel-prize-economic-sciences-2002",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-12/vernon_smith_retro_0.jpg?itok=5nN6jiMk",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -211,11 +211,11 @@
    "url": "https://www.gmu.edu/news/2026-12/george-mason-university-names-andrew-woodall-dean-admissions",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-12/andy_woodall_thumbnail.jpeg?itok=BVgENPgR",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-12-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -223,11 +223,11 @@
    "url": "https://www.longwood.edu/news/2026/hannaham-named-winner-of-the-45th-dos-passos-prize/",
    "summary": "Novelist and visual artist James Hannaham has been selected as the winner of the 45th John Dos Passos Prize for Literature, an award presented annually by Longwood University to a talented American writer whose work experiments with form, explores a range of voices and merits further recognition.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/James-Hannaham-Headshot-640x381.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-12-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -235,11 +235,11 @@
    "url": "https://www.radford.edu/news/2026/acp-agreement-release.html",
    "summary": "New 3+3 pathway offers two degrees in six years, connecting career preparation with service to rural and underserved communities.",
    "image_url": "https://www.radford.edu/news/_images/2026/radford-acp-og.jpg",
-   "category": "Academics",
+   "category": "Health & Medicine",
    "published_at": "2026-12-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -247,11 +247,11 @@
    "url": "https://www.uvawise.edu/news/2026/12/uva-wise-releases-fall-deans-list-2026",
    "summary": "UVA Wise has announced its Fall Dean’s List. The 579 students named to the Dean’s List earned a grade point average of 3.5 or higher on a 4.0 scale in the current semester and were enrolled in at least 12 undergraduate credit hours.",
    "image_url": null,
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -259,11 +259,11 @@
    "url": "https://www.umw.edu/news/2026/12/16/umw-and-mwhc-mark-2026-milestone-toward-proposed-medical-school-in-fredericksburg/",
    "summary": "The Mary Washington Healthcare Board of Trustees and the University of Mary Washington Board of Visitors have both approved an initial affiliation agreement for the proposed Mary Washington College of Medicine, marking a significant milestone in the institutions’ efforts to establish a community-based medical school in Fredericksburg, Virginia.The approvals, granted during each board’s final meeting",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/12/NewRelease_MWHC_UMW.jpg",
-   "category": "Around Campus",
+   "category": "Health & Medicine",
    "published_at": "2026-12-16T19:43:36+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -271,11 +271,11 @@
    "url": "https://news.wm.edu/2026/12/16/from-the-stage-to-the-archives-how-a-wm-alumna-fuses-performance-and-history/",
    "summary": "After studying theatre and working as a colonial interpreter, Nicole Brown ‘13, M.A. ‘22, Ph.D. ‘26 researched the Bray School.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/12/16121330/brown-1260-720x480.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-12-16T12:24:28-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -287,7 +287,7 @@
    "published_at": "2026-12-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -299,7 +299,7 @@
    "published_at": "2026-12-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -311,7 +311,7 @@
    "published_at": "2026-12-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -323,7 +323,7 @@
    "published_at": "2026-12-15T16:46:03+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -331,11 +331,11 @@
    "url": "https://news.wm.edu/2026/12/15/william-mary-st-eustatius-celebrate-decades-of-archaeological-collaboration/",
    "summary": "Leaders from William & Mary, the Caribbean island of St. Eustatius, the U.S. Department of State and the Kingdom of the Netherlands gathered Nov. 16 to celebrate the opening of a new museum.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/12/09150622/Governor-of-St-Eustatius-Visit-091026-1263.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-15T07:14:31-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -343,11 +343,11 @@
    "url": "https://www.jmu.edu/news/arts/2026/12-15-community-music-school.shtml",
    "summary": "The school will grow out of the Shenandoah Valley Preparatory Music program, which Eastern Mennonite University has operated since 1988.",
    "image_url": "https://www.jmu.edu/_images/news/2026/community-music-school-percussion-lesson.jpg",
-   "category": "Arts & Culture",
+   "category": "Community & Service",
    "published_at": "2026-12-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -355,11 +355,11 @@
    "url": "https://www.jmu.edu/news/2026/12/12-15-partners-in-peace-nobel-week.shtml",
    "summary": "What does it take to change the world? For two JMU students, the journey began in the classroom and led to Nobel Week in Oslo, where they discovered new ways to turn hope into action.",
    "image_url": "https://www.jmu.edu/news/2026/_images/partners_in_peace_lead.png",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-12-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -371,7 +371,7 @@
    "published_at": "2026-12-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -383,7 +383,7 @@
    "published_at": "2026-12-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -391,11 +391,11 @@
    "url": "https://www.radford.edu/news/2026/career-launch-winter-2026.html",
    "summary": "On Dec. 9, the Davis College of Business and Economics hosted its periodic “Career Launch” celebration for seniors who have already secured post-graduation employment. At the event, they announced their new positions while also firing water-filled balloons near the entrance of Kyle Hall.",
    "image_url": "https://www.radford.edu/news/_images/2026/career-launch-winter-26-og.jpg",
-   "category": "Academics",
+   "category": "Student Life",
    "published_at": "2026-12-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -407,7 +407,7 @@
    "published_at": "2026-12-14T18:04:58+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -415,11 +415,11 @@
    "url": "https://www.umw.edu/news/2026/12/14/umw-internships-receive-statewide-recognition-make-regional-impact/",
    "summary": "A tall tree at the University of Mary Washington’s headquarters for Career and Workforce says it all.Decked out with ornaments inscribed with student sentiments about how their UMW experiences have set them up for success, the tree mirrored the point of a recent reception – to celebrate a standout year for internships in the Fredericksburg",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/12/NewRelease_holidaytree.jpg",
-   "category": "Community & Service",
+   "category": "Student Life",
    "published_at": "2026-12-14T15:52:55+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -427,11 +427,11 @@
    "url": "https://www.vmi.edu/the-vanguard-elizabeth-stann-28/",
    "summary": "When Elizabeth Stann ’28 first arrived at Virginia Military Institute, speaking up in a classroom was a challenge for her. Since then, she has grown more confident in sharing her opinions, engaging in debate, and leading others.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/10/StannElizabeth2027KN01-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-14T13:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -443,7 +443,7 @@
    "published_at": "2026-12-14T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -451,11 +451,11 @@
    "url": "https://www.vmi.edu/mens-swimming-excels-at-cscaa-open-water-championships/",
    "summary": "Originally published on VMIKeydets.com. Before taking their fall semester exams, a select group of VMI swimmers were put to a different kind of test, competing in the CSCAA Open Water",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/12/CSCAAOpenWater2026.webp",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-12-13T01:41:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -467,7 +467,7 @@
    "published_at": "2026-12-12T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -479,7 +479,7 @@
    "published_at": "2026-12-12T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -491,7 +491,7 @@
    "published_at": "2026-12-11T19:05:25+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -499,11 +499,11 @@
    "url": "https://www.vmi.edu/study-abroad-ambassadors-caleb-wolf-28/",
    "summary": "Caleb Wolf ’28 wanted to take his studies beyond the classroom and immerse himself in a new culture. Thanks to an opportunity to study abroad in Morocco, he was able to do so.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/09/WolfCaleb2027KN01-scaled.jpg",
-   "category": "Research",
+   "category": "Student Life",
    "published_at": "2026-12-11T13:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -511,11 +511,11 @@
    "url": "https://www.jmu.edu/news/2026/12/11-alumna-supports-jmu-foster-children.shtml",
    "summary": "The greatest gifts can change lives. This season of giving, discover how JMU alumna Sara Will (’00) is turning her personal story of adoption into opportunity for future Dukes.",
    "image_url": "https://www.jmu.edu/news/2026/_images/lead_image1.png",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -523,11 +523,11 @@
    "url": "https://cnu.edu/news/2026/12/11-cnu-study-abroad/index.html",
    "summary": "",
    "image_url": "https://cnu.edu/news/2026/12/11-cnu-study-abroad/study-abroad-webheader.jpg",
-   "category": "Research",
+   "category": "Student Life",
    "published_at": "2026-12-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Radford",
@@ -539,7 +539,7 @@
    "published_at": "2026-12-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -547,11 +547,11 @@
    "url": "https://www.uvawise.edu/news/2026/12/uva-wise-receives-reaffirmation-accreditation",
    "summary": "UVA Wise announced today that they have received reaffirmation of their accreditation by The Commission on Colleges and Universities, who accredits institutions as the Southern Association of Colleges and Schools Commission on Colleges.",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/teaser_sm/public/2026-12/lake-teaser.jpg?itok=nCaKYjpS",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-12-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -563,7 +563,7 @@
    "published_at": "2026-12-10T11:34:40-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -575,7 +575,7 @@
    "published_at": "2026-12-10T07:52:40-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -583,11 +583,11 @@
    "url": "https://www.jmu.edu/news/2026/12/10_cisr_advances_global_security.shtml",
    "summary": "A new, historic award builds on nearly 30 years of CISR’s work advancing global security and humanitarian recovery through international partnerships.",
    "image_url": "https://www.jmu.edu/_images/news/2026/jmu_demining_lead.jpeg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-12-10T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -599,7 +599,7 @@
    "published_at": "2026-12-10T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -611,7 +611,7 @@
    "published_at": "2026-12-09T16:07:05-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -623,7 +623,7 @@
    "published_at": "2026-12-09T14:01:46-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -631,11 +631,11 @@
    "url": "https://www.vmi.edu/ron-carter-78-named-to-virginia-sports-hall-of-fame-class-of-2027/",
    "summary": "Originally published on VMIKeydets.com. VMI Basketball great Ron Carter ’78 has been named to the Virginia Sports Hall of Fame Class of 2027 alongside eight other inductees, the organization announced",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/12/RonCarterHOF.webp",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-12-09T01:50:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -643,11 +643,11 @@
    "url": "https://www.jmu.edu/news/2026/12/09-mm-student-athlete-go-together.shtml",
    "summary": "JMU’s approach to academic support starts with a simple philosophy: Student-athletes are students first.",
    "image_url": "https://www.jmu.edu/_images/news/2026/mm-student-athlete-wbb.jpeg",
-   "category": "Student Life",
+   "category": "Athletics",
    "published_at": "2026-12-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -659,7 +659,7 @@
    "published_at": "2026-12-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T21:12:08+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -671,7 +671,7 @@
    "published_at": "2026-12-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -679,11 +679,11 @@
    "url": "https://www.vsu.edu/news/2026/vsu-celebrates-historic-first-as-21-year-old-graduate-earns-bachelors-and-masters-degrees-through-accelerated-program.php",
    "summary": "After losing his grandmother and brother just two months apart, Demetrius Wilkins becomes the first graduate of VSU’s 4+1 degree program",
    "image_url": "https://www.vsu.edu/news/2026/uploads/D_Wilkins.jpg",
-   "category": "Academics",
+   "category": "Student Life",
    "published_at": "2026-12-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -695,7 +695,7 @@
    "published_at": "2026-12-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -703,11 +703,11 @@
    "url": "https://www.umw.edu/news/2026/12/08/social-media-solutions-a-snap-for-umw-business-students/",
    "summary": "A dozen University of Mary Washington seniors spent days preparing for a College of Business competition, but Olivia Geoghegan and Katelyn Hua ate, slept and breathed the assignment. Roommates at Eagle Landing, they talked data, slide decks and delivery over snacks in their living room, while they hung out with friends and during dinner.“We discussed",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/12/NewRelease_CoBCaseCompetition_2026.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-08T20:45:46+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -715,11 +715,11 @@
    "url": "https://www.umw.edu/news/2026/12/08/umws-great-lives-series-to-examine-a-range-of-extraordinary-characters/",
    "summary": "The U.S. Capitol, Queen Elizabeth II and Rose Kennedy are among the topics that will kick off the University of Mary Washington’s 2027 William B. Crawley Great Lives Lecture Series, which spotlights a cast of compelling characters along with a couple of villains.This latest lineup marks the 24th season of the signature community event featuring",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2025/11/NewRelease_GreatLives_1024x413.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-12-08T18:49:03+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -727,11 +727,11 @@
    "url": "https://www.nsu.edu/News/2026/Jenita-Harris-A-Dream-Nearly-30-Years-in-the-Makin",
    "summary": "For Norfolk State University graduate Jenita Harris, earning her degree is more than a personal achievement. It represents perseverance, family legacy and a lifelong commitment to education.",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/12/Jenita-Harris-news.jpg?ext=.jpg",
-   "category": "Academics",
+   "category": "Student Life",
    "published_at": "2026-12-08T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -739,11 +739,11 @@
    "url": "https://www.vmi.edu/lewis-wins-weight-class-to-lead-wrestling-at-patriot-open/",
    "summary": "Originally published on VMIKeydets.com. VMI Wrestling stayed in the state of Virginia for their latest tournament, traveling to Fairfax for the Patriot Open, hosted by George Mason on Sunday, Dec.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/12/LewisWrestling20261206.webp",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-12-07T13:46:12+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -751,11 +751,11 @@
    "url": "https://www.vmi.edu/the-vanguard-kanokpon-gun-mettasat-27/",
    "summary": "Leading by example is Kanokpon “Gun” Mettasat’s ’27 style. His time at Virginia Military Institute has allowed him to change and grow, thanks to the challenges he’s faced and the mistakes he’s made.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/10/MettasatKanokpon2027KN02-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-07T13:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -763,11 +763,11 @@
    "url": "https://news.wm.edu/2026/12/07/who-is-emma-beelner-28/",
    "summary": "Emma Beelner '28, a Monroe Scholar majoring in history and public policy, will realize a longtime dream when she appears on the Dec. 10 episode of “Jeopardy!”",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/12/04162936/emma-horizontal-720x481.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-12-07T08:33:01-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -779,7 +779,7 @@
    "published_at": "2026-12-07T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -787,11 +787,11 @@
    "url": "https://news.wm.edu/2026/12/04/religious-studies-introduces-new-judaic-studies-major/",
    "summary": "Students can deepen their exploration into Jewish traditions from the ancient world to the present through the new Judaic studies major.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/12/04095017/judaic-studies-1260-360x240.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-04T09:55:50-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -799,11 +799,11 @@
    "url": "https://www.vmi.edu/vmi-conducts-december2026-ceremonies/",
    "summary": "VMI will welcome two distinguished alumni back to post as guest speakers for December 2026 commissioning and commencement ceremonies.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/12/Dec2026Speakers.png",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-03T18:30:13+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -811,11 +811,11 @@
    "url": "https://news.wm.edu/2026/12/03/shooting-for-the-stars-a-wm-alumnas-trailblazing-career-in-spaceflight/",
    "summary": "With over 60 years at NASA, Sheila Thibeault ‘66 reflects on achievements and current projects.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/12/03104948/27sthibeault-1260-360x240.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-12-03T10:58:28-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -827,7 +827,7 @@
    "published_at": "2026-12-03T09:11:28-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -839,7 +839,7 @@
    "published_at": "2026-12-03T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -851,7 +851,7 @@
    "published_at": "2026-12-02T20:55:10+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -863,7 +863,7 @@
    "published_at": "2026-12-02T19:01:23+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -871,11 +871,11 @@
    "url": "https://www.umw.edu/news/2026/12/01/a-braver-way-to-debate-umw-students-embrace-unique-approach-to-exploring-important-issues/",
    "summary": "For University of Mary Washington student Braderick Hatch Jr., a junior sociology major, preparing for a campus debate on data centers meant conducting months of research.Throughout the fall semester, Hatch and his fellow Braver Campus Conversations student interns investigated the issue and organized the debate, held Nov. 18 in UMW’s Lee Hall. The event explored",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_BraverCampusDebate.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-01T14:52:57+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -887,7 +887,7 @@
    "published_at": "2026-12-01T14:19:19+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -899,7 +899,7 @@
    "published_at": "2026-12-01T08:58:53-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -907,11 +907,11 @@
    "url": "https://cnu.edu/news/2026/12/01-bces-f-burke/index.html",
    "summary": "Professor Russ Burke’s work to protect a disappearing Chesapeake Bay community brings real-world environmental challenges to life for both students and television audiences",
    "image_url": "https://cnu.edu/news/2026/12/01-bces-f-burke/tangier-webheader.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-12-01T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -919,11 +919,11 @@
    "url": "https://www.longwood.edu/news/2026/scott-center-dedication/",
    "summary": "This fall Longwood University dedicated the N.H. “Cookie” Scott Center, a gathering place for students at the heart of campus, celebrating the legacy of a trailblazer whose leadership, service and advocacy have helped shape the university for five decades.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Cookie-Scott-Dedication-143-640x416.jpg",
-   "category": "Community & Service",
+   "category": "Student Life",
    "published_at": "2026-12-01T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -935,7 +935,7 @@
    "published_at": "2026-11-30T14:42:14-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -943,11 +943,11 @@
    "url": "https://www.vmi.edu/the-vanguard-meagan-riding-27/",
    "summary": "Unsure of who she was when she first got to Virginia Military Institute, Meagan Riding ’27 hasn’t just grown as a student, but as a person.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/10/RidingMeagan2027KN02-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-30T13:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -959,7 +959,7 @@
    "published_at": "2026-11-30T09:19:21-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -967,11 +967,11 @@
    "url": "https://www.longwood.edu/news/2026/alumni-music-studio/",
    "summary": "Shortly after graduation, Montana Nelson Dellinger ’19 began leading a double life. An office administrator at a Richmond HVAC company by day, she moonlighted as a traveling piano and clarinet instructor in her downtime.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/2025-12-03_17-34-11_1764801257_edited-640x426.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-11-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -983,7 +983,7 @@
    "published_at": "2026-11-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -991,11 +991,11 @@
    "url": "https://www.umw.edu/news/2026/11/23/umw-board-of-visitors-advances-plans-for-mary-washington-college-of-medicine/",
    "summary": "The University of Mary Washington Board of Visitors has advanced plans for the Mary Washington College of Medicine, passing a resolution at its Nov. 20, 2026, meeting to approve the establishment of the new academic unit and taking several actions necessary to pursue Virginia’s newest medical school.This board’s resolution is a first step in a",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2025/12/NewRelease_BridgePhoto.jpg",
-   "category": "Academics",
+   "category": "Health & Medicine",
    "published_at": "2026-11-23T18:21:31+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1003,11 +1003,11 @@
    "url": "https://www.umw.edu/news/2026/11/23/umw-brings-the-liberal-arts-to-life-through-three-distinctive-schools/",
    "summary": "The University of Mary Washington has long been a hub for interdisciplinary teaching, public engagement and career preparation across the liberal arts and sciences. Now, through three newly established schools within the College of Arts and Sciences, UMW is strengthening the academic communities at the University’s core, creating new opportunities for faculty leadership, collaborative learning",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_SCHEVInternshipGrant.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-11-23T18:20:39+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1015,11 +1015,11 @@
    "url": "https://www.vmi.edu/vmi-class-of-2028-celebrates-milestone/",
    "summary": "For Virginia Military Institute 2nd Class cadets, November heralds the long-awaited, highly anticipated Ring Figure.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/11/RFBall2027HLM042-copy-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-23T16:39:48+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1031,7 +1031,7 @@
    "published_at": "2026-11-23T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1039,11 +1039,11 @@
    "url": "https://www.vmi.edu/a-vmi-connection-in-the-collections/",
    "summary": "2LT J. Blake Worley, U.S. Army, VMI Class of 2026, found a connection to his own VMI roots while working at the Fort Knox Patton Museum.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/11/841410479_1089184527066512_580279905663749785_n.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-11-22T17:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1051,11 +1051,11 @@
    "url": "https://www.vmi.edu/moreschi-concluding-time-as-vmis-dean/",
    "summary": "This week, Brig. Gen. Robert W. Moreschi, deputy superintendent for academics and dean of the faculty, publicly announced he will step down from his responsibilities at the conclusion of the current fiscal year on June 30, 2027.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/11/MoreschiBob2023-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-11-20T20:45:27+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1063,11 +1063,11 @@
    "url": "https://www.umw.edu/news/2026/11/20/scrapbook-of-memories-stories-of-firsts-student-curated-exhibition-showcases-mary-washington-trailblazers/",
    "summary": "Mary Wong Moy ’51 collected countless souvenirs for her college scrapbook. Snapshots, class schedules, theatre playbills, menus and dance cards from formal events and holiday napkins from Seacobeck Hall paint a picture of what life was like for Moy, the first Asian American student to graduate from Mary Washington.“I have great memories from Mary Washington,”",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_MaryWong.jpg",
-   "category": "Student Life",
+   "category": "Arts & Culture",
    "published_at": "2026-11-20T15:16:03+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1075,11 +1075,11 @@
    "url": "https://www.vmi.edu/veterans-receive-cards-of-thanks/",
    "summary": "Military veterans and active-duty personnel working at Virginia Military Institute were delighted to receive greetings of thanks on Veterans Day from kindergartners at Harrington Waddell Elementary School.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/11/VeteransCards2027KN08-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-20T14:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1087,11 +1087,11 @@
    "url": "https://www.vmi.edu/the-vanguard-andrew-ruocco-28/",
    "summary": "Growing up in New England, Andrew Ruocco ’28 was familiar with the service academies — West Point and the Naval Academy, specifically. He had always dreamed of going to one. When it came time to apply to colleges, the Massachusetts –born student applied to a number of places: service academies, small military colleges, and other universities.",
    "image_url": "https://www.vmi.edu/wp-content/uploads/2026/11/RuoccoAndrew2027KN01-1-scaled.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-20T13:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1099,11 +1099,11 @@
    "url": "https://cnu.edu/news/2026/11/20-sec-cybersecurity/index.html",
    "summary": "",
    "image_url": "https://cnu.edu/news/2026/11/20-sec-cybersecurity/cyberbridge-webheader.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-11-20T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VMI",
@@ -1115,7 +1115,7 @@
    "published_at": "2026-11-19T18:45:41+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1123,11 +1123,11 @@
    "url": "https://www.umw.edu/news/2026/11/19/umw-community-helps-honor-pioneering-musician-during-native-american-heritage-month/",
    "summary": "A request for an unfamiliar song. An improvised riff. A mic randomly placed in front of an amp.A series of impromptu events at a 1950s sock hop in Fredericksburg led to the creation of a signature sound. With the resulting hit single, Rumble, Native American guitarist and songwriter Link Wray became known as the “Godfather",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_ChrisWilliams-1.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-11-19T17:36:42+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1139,7 +1139,7 @@
    "published_at": "2026-11-19T15:48:14+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1147,11 +1147,11 @@
    "url": "https://www.uvawise.edu/news/2026/11/generations-come-scholarship-carries-legacy-three-young-men",
    "summary": "The Trey James, Trevor Easterling, Nate Jordan Memorial Scholarship was established by the family and friends of Trey, Trevor and Nate.",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/teaser_sm/public/2026-11/scholarship-teaser.jpg?itok=q6fU4ITr",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-11-19T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -1163,7 +1163,7 @@
    "published_at": "2026-11-19T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -1175,7 +1175,7 @@
    "published_at": "2026-11-19T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1183,11 +1183,11 @@
    "url": "https://www.umw.edu/news/2026/11/18/because-of-you-umw-donors-empower-students-to-find-their-purpose-and-shape-their-futures/",
    "summary": "University of Mary Washington senior Adam McAninley discovered his passion for politics while watching a presidential debate at age 8. He later developed an interest in protecting the environment and organized recycling drives and garbage clean-ups in high school.Now a political science and environmental science double major, he has served as president of UMW’s Honor",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_CelebrationofGiving_2026.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-18T16:33:21+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -1195,11 +1195,11 @@
    "url": "https://www.longwood.edu/news/2026/rowe-endowment/",
    "summary": "A lifelong love of history and travel, a deep appreciation for Longwood and a desire to give back have come together in a new investment in the university’s future.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Bernie-Rowe-Richard-Couture-746x497.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-11-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1211,7 +1211,7 @@
    "published_at": "2026-11-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1223,7 +1223,7 @@
    "published_at": "2026-11-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1235,7 +1235,7 @@
    "published_at": "2026-11-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -1243,11 +1243,11 @@
    "url": "https://www.vsu.edu/news/2026/virginia-state-university-makes-history-with-wind-symphony-and-concert-choir-performances-at-2026-vmea-conference.php",
    "summary": "VSU Wind Symphony becomes the first concert band from an HBCU selected to perform at the prestigious statewide conference.",
    "image_url": "https://www.vsu.edu/news/2026/uploads/VSU Wind Symphony.jpeg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-11-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1255,11 +1255,11 @@
    "url": "https://www.uvawise.edu/news/2026/11/napoleon-hill-foundation-makes-gift-uva-wise-honor-don-greens-successful-career",
    "summary": "",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/lead_inset/public/images/lead/2026-11/napoleon-hill-gift.jpg?itok=PtkqA3R5",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-11-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -1271,7 +1271,7 @@
    "published_at": "2026-11-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1283,7 +1283,7 @@
    "published_at": "2026-11-13T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1295,7 +1295,7 @@
    "published_at": "2026-11-10T19:30:49+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1303,11 +1303,11 @@
    "url": "https://cnu.edu/news/2026/11/10-andrew-elgin/index.html",
    "summary": "",
    "image_url": "https://cnu.edu/news/2026/11/10-andrew-elgin/webheader.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-11-10T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1319,7 +1319,7 @@
    "published_at": "2026-11-10T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -1331,7 +1331,7 @@
    "published_at": "2026-11-07T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1339,11 +1339,11 @@
    "url": "https://www.umw.edu/news/2026/11/06/umw-brings-admissions-decisions-and-the-mary-wash-experience-to-communities-across-virginia/",
    "summary": "The University of Mary Washington is taking the college search on the road this November, bringing admissions counselors, staff, faculty, current students and alumni to communities across Virginia for a series of Regional Admissions Receptions. UMW heads to:Charlottesville: Tuesday, Nov. 10, from 6 to 8 p.m. at The Center at BelvedereRichmond: Thursday, Nov. 12, from",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_Fall2026Campus.jpg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-11-06T16:34:35+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1351,11 +1351,11 @@
    "url": "https://www.umw.edu/news/2026/11/06/election-day-volunteers-trolley-rides-put-umw-voters-on-track-for-civic-engagement/",
    "summary": "“Cast Your Vote” stickers, red-white-and-blue doughnuts and star-shaped balloons drew attention at the University of Mary Washington’s Double Drive on Election Day.But the real stars were the more than 200 students who took advantage of free trolley rides to cast their ballots in the 2026 midterm elections and the UMW Votes volunteers who helped them",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/11/NewRelease_ElectionDay2026.jpg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-11-06T15:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -1363,11 +1363,11 @@
    "url": "https://www.longwood.edu/news/2026/moton-scholar/",
    "summary": "Allanah Smith ’27 was enjoying a late summer day with family and friends on Buggs Island Lake near her home in Boydton, Virginia, when a familiar Longwood name flashed across her phone.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Moton-Scholar-2026-4-640x426.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-11-06T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1379,7 +1379,7 @@
    "published_at": "2026-11-05T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia State",
@@ -1391,7 +1391,7 @@
    "published_at": "2026-11-05T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -1403,7 +1403,7 @@
    "published_at": "2026-11-04T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1415,7 +1415,7 @@
    "published_at": "2026-11-03T14:40:01+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1423,11 +1423,11 @@
    "url": "https://www.odu.edu/article/big-blue-gets-moving-for-international-exercise-medicine-challenge",
    "summary": "",
    "image_url": "https://www.odu.edu/sites/default/files/styles/news_tile_large/public/images/Screenshot%202026-10-29%20at%209.55.29%E2%80%AFAM.png?h=845b7331",
-   "category": "Around Campus",
+   "category": "Health & Medicine",
    "published_at": "2026-10-29T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1435,11 +1435,11 @@
    "url": "https://www.umw.edu/news/2026/10/28/umw-earns-top-employer-honors-for-providing-college-internship-opportunities/",
    "summary": "The University of Mary Washington has earned another distinction for its commitment to internships, this time for the opportunities it provides as an employer.The Virginia Economic Development Partnership has recognized Mary Washington with two regional honors through its inaugural 2026 InternshipsVA Top Employers for Interns awards. The accolades celebrate UMW’s commitment to providing high-quality internship",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/10/NewRelease_InVA_TopEmployer.jpg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-10-28T13:27:15+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1451,7 +1451,7 @@
    "published_at": "2026-10-27T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1463,7 +1463,7 @@
    "published_at": "2026-10-22T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1475,7 +1475,7 @@
    "published_at": "2026-10-21T20:23:21+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Mary Washington",
@@ -1483,11 +1483,11 @@
    "url": "https://www.umw.edu/news/2026/10/21/umw-alumna-author-will-tell-her-own-story-for-cultural-celebration-keynote/",
    "summary": "Beka Kruse Wueste ’06 had been filling notebooks with poems, plays and prose since childhood, but she was reluctant to show her writing to others. That was impossible to avoid when she took a class with Professor Emeritus of English Warren Rochelle at the University of Mary Washington.“You couldn’t take his writing workshop without sharing",
    "image_url": "https://www.umw.edu/news/wp-content/uploads/sites/7/2026/10/NewRelease_BekaWueste_2026.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-10-21T16:36:25+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1499,7 +1499,7 @@
    "published_at": "2026-10-21T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Christopher Newport",
@@ -1511,7 +1511,7 @@
    "published_at": "2026-10-19T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1523,7 +1523,7 @@
    "published_at": "2026-10-16T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1531,11 +1531,11 @@
    "url": "https://www.odu.edu/article/finding-their-footing-first-ascent-helps-new-monarchs-build-community-before-classes-begin",
    "summary": "",
    "image_url": "https://www.odu.edu/sites/default/files/styles/news_tile_large/public/images/FirstAscent-80.jpg?h=aabc9906",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-10-09T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -1543,11 +1543,11 @@
    "url": "https://news.wm.edu/2026/10/02/wm-ranked-no-1-among-public-universities-for-making-an-impact/",
    "summary": "William & Mary has been named the nation’s top public university for students seeking to make a difference in the world, according to The Princeton Review’s newly released 2027 Best Value Colleges rankings.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/09/30185210/h4h-1260.jpg",
-   "category": "Community & Service",
+   "category": "Student Life",
    "published_at": "2026-10-02T07:15:18-04:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1559,7 +1559,7 @@
    "published_at": "2026-09-30T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1571,7 +1571,7 @@
    "published_at": "2026-09-22T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1579,11 +1579,11 @@
    "url": "https://www.nsu.edu/News/2026/Freshman-Convocation-Welcomes-Class-of-2030-to-Nor",
    "summary": "Norfolk State University held a convocation ceremony during its Founders Day week to formally welcome the Class of 2030 and celebrate its institutional legacy.",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/09/Freshman-Convocation.jpg?ext=.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-09-22T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1595,7 +1595,7 @@
    "published_at": "2026-09-21T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1603,11 +1603,11 @@
    "url": "https://www.nsu.edu/News/2026/Battle-of-the-Bay-Coaches-Luncheon",
    "summary": "/News",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/09/Battle-teaser.jpg?ext=.jpg",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-09-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1619,7 +1619,7 @@
    "published_at": "2026-09-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1631,7 +1631,7 @@
    "published_at": "2026-09-16T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1643,7 +1643,7 @@
    "published_at": "2026-09-15T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Old Dominion",
@@ -1651,11 +1651,11 @@
    "url": "https://www.odu.edu/article/old-dominion-universitys-49th-annual-literary-festival-celebrates-great-writing-and-other",
    "summary": "",
    "image_url": "https://www.odu.edu/sites/default/files/styles/news_tile_large/public/images/LitFest_Graphic_2.jpg?h=d1cb525d",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-09-15T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1667,7 +1667,7 @@
    "published_at": "2026-09-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1679,7 +1679,7 @@
    "published_at": "2026-09-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1691,7 +1691,7 @@
    "published_at": "2026-09-15T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -1699,11 +1699,11 @@
    "url": "https://www.nsu.edu/News/2026/From-Spartan-to-Navy-Captain",
    "summary": "Captain Desmond Walker, U.S. Navy, earned his Bachelor of Science in Electronics Technology in 2005. More than two decades later, he returned to the university’s campus to receive his promotion to captain—surrounded by family, friends, fellow service members and the NSU community.",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/55505972494_634cae753c_o.jpg?ext=.jpg",
-   "category": "Community & Service",
+   "category": "Research",
    "published_at": "2026-09-03T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1711,11 +1711,11 @@
    "url": "https://www.uvawise.edu/news/2026/09/uva-wise-2026-benefactor-year",
    "summary": "UVA Wise recognized its 2026 Benefactor of the Year on Saturday in celebration of exceptional generosity and the lasting difference philanthropy makes for students.",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/teaser_sm/public/2026-09/UVA-Wise-Benefactor-2026-teaser.jpg?itok=59VRHn0U",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-09-03T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA Wise",
@@ -1723,11 +1723,11 @@
    "url": "https://www.uvawise.edu/news/2026/09/uva-wise-names-2026-volunteers-year",
    "summary": "UVA Wise has named Rhonda Perkins, Charles Lawson and Don Green as its 2026 Volunteers of the Year, recognizing their dedication to the College and its students.",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/teaser_sm/public/2026-09/UVA-Wise-Benefactors-2026-teaser.jpg?itok=AjGFLp9Z",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-09-02T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -1747,11 +1747,11 @@
    "url": "https://www.uvawise.edu/news/2026/08/uva-wise-class-2030-celebrated-convocation",
    "summary": "UVA Wise Chancellor Donna P. Henry welcomed the Class of 2030 and encouraged students to embrace the opportunities, challenges and experiences that will shape their college years.",
    "image_url": "https://www.uvawise.edu/sites/default/files/styles/teaser_sm/public/2026-08/convocation-teaser.jpg?itok=wdRIETqQ",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-18T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -1759,7 +1759,7 @@
    "url": "https://news.wm.edu/2026/08/17/new-applied-ai-major-prepares-students-to-lead-in-an-ai-powered-world/",
    "summary": "To prepare students for a future transformed by AI, William & Mary is launching a new major in Applied AI.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/08/13114449/ISC4-012226-3122-720x480.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-17T07:25:42-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-17T17:44:51.216047+00:00",
@@ -1771,7 +1771,7 @@
    "url": "https://news.vcu.edu/article/first-year-and-transfer-students-join-the-vcu-community",
    "summary": "The newest members of the ‘Ramily’ get their official welcome to campus during New Student Convocation, Spirit Walk and Block Party.",
    "image_url": "https://news.vcu.edu/image/d8cf0cef-60b8-410c-8f2e-a08051f3e283/feature",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-18T02:11:06.233358+00:00",
@@ -1819,7 +1819,7 @@
    "url": "https://www.gmu.edu/news/2026-08/food-medicine-six-insights-george-mason-nutrition-expert",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-08/hopgood_photoprovided-thumb.png?itok=G094uDEM",
-   "category": "Around Campus",
+   "category": "Health & Medicine",
    "published_at": "2026-08-17T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-17T21:44:32.005530+00:00",
@@ -1891,7 +1891,7 @@
    "url": "https://news.wm.edu/2026/08/14/former-wm-rector-wmf-chair-fcc-chair-to-welcome-class-of-2030-at-convocation/",
    "summary": "Michael K. Powell '85, D.P.S. '02 will welcome William & Mary students this month at Opening Convocation on Aug. 26.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/08/14083327/Michael-Powell-101625-1032-1-1-1-720x480.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-14T08:59:12-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-14T13:27:21.946751+00:00",
@@ -1903,7 +1903,7 @@
    "url": "https://news.wm.edu/2026/08/13/symphony-under-the-stars-and-by-the-lake/",
    "summary": "The Virginia Symphony Orchestra will return to Williamsburg this September for a free outdoor performance as part of its annual \"Symphony Under the Stars\" series, bringing an evening of orchestral favorites to William & Mary's…",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/07/28140712/Virginia-Symphony-082403-6809-720x480.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-08-13T07:56:15-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-13T15:38:19.491583+00:00",
@@ -1963,7 +1963,7 @@
    "url": "https://www.gmu.edu/news/2026-08/saic-intern-excels-and-out-classroom",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-08/260806105.jpg?itok=5XIFGgYP",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-08-13T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-13T15:38:19.491583+00:00",
@@ -1975,7 +1975,7 @@
    "url": "https://news.wm.edu/2026/08/12/wms-we-the-teachers-brings-educators-from-all-50-states-for-civics-training/",
    "summary": "Led by W&M’s Strategic Cultural Partnerships team in collaboration with the National Council for History Education, the congress brought in 100 educators for an immersive week of professional learning in American history and civic education…",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/08/12085605/We-The-Teachers-2026-2-720x481.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-08-12T10:43:06-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-12T15:09:35.689055+00:00",
@@ -1987,7 +1987,7 @@
    "url": "https://news.wm.edu/2026/08/12/muscarelle-exhibition-marks-25-years-since-9-11-through-its-architecture/",
    "summary": "Spread across four galleries, the 9/11 exhibition at the Muscarelle Museum traces the history of the World Trade Center from its origins in the 1960s through the site's reconstruction in the decades following the attacks.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/08/05122423/911-1260--720x480.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-08-12T08:08:28-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-12T15:09:35.689055+00:00",
@@ -1999,11 +1999,11 @@
    "url": "https://www.longwood.edu/news/2026/longwood30/",
    "summary": "Summer is an exciting time for new Lancers—a time of hope for new beginnings and anticipation of what the future holds. We asked 24 incoming freshmen about their career goals, why they chose Longwood, what they’re excited for, what they’re bringing from home and a fun fact about themselves.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/2026-08-Longwood30-Social-Graphic-new-1200x631.png",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-12T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "George Mason",
@@ -2035,7 +2035,7 @@
    "url": "https://news.vt.edu/art/2026/august/doodle-aug-13-2026.html",
    "summary": "",
    "image_url": "https://news.vt.edu/content/news_vt_edu/en/art/2026/august/doodle-aug-13-2026/_jcr_content/image.transform/l-medium/image.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-12T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-12T20:05:58.155516+00:00",
@@ -2071,7 +2071,7 @@
    "url": "https://www.gmu.edu/news/2026-08/fall-books-writers-schools-reaches-more-1000-students",
    "summary": "",
    "image_url": "https://www.gmu.edu/sites/default/files/styles/large/public/2026-08/author_schools_thumbnail.jpeg?itok=5Tab92ME",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-12T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-12T15:09:35.689055+00:00",
@@ -2167,7 +2167,7 @@
    "url": "https://news.vt.edu/art/2026/august/doodle-aug-12-2026.html",
    "summary": "",
    "image_url": "https://news.vt.edu/content/news_vt_edu/en/art/2026/august/doodle-aug-12-2026/_jcr_content/image.transform/l-medium/image.jpg",
-   "category": "Around Campus",
+   "category": "Health & Medicine",
    "published_at": "2026-08-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2203,7 +2203,7 @@
    "url": "https://news.wm.edu/2026/08/06/wm-to-participate-in-entente-cordiale-day-challenge-on-ai-power-and-ethics/",
    "summary": "William & Mary will join George Washington University, the University of Virginia, Lafayette College, Columbia University and the University of Alabama as partner universities in the 2026-2027 challenge.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/08/06101858/Screenshot-2026-08-06-at-8.17.46-AM-720x480.jpg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-08-06T10:23:03-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2267,7 +2267,7 @@
    "published_at": "2026-08-04T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2299,11 +2299,11 @@
    "url": "https://www.odu.edu/public-health/article/one-family-three-paths-how-a-professor-and-his-sons-are-all-odu",
    "summary": "",
    "image_url": "https://www.odu.edu/sites/default/files/styles/news_tile_large/public/images/blando-family-photo.jpg?h=cf074214",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-08-03T12:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2311,7 +2311,7 @@
    "url": "https://news.wm.edu/2026/08/03/learning-french-through-food/",
    "summary": "This past semester, students from William & Mary’s French House, one of eight residential language programs on campus, learned that first-hand through a Chef in Residence series, which offered students a chance to explore French…",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/07/31085205/french-1260-360x240.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-08-03T08:10:43-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2323,7 +2323,7 @@
    "url": "https://news.wm.edu/2026/07/31/wise-words/",
    "summary": "Bob Wise ’86 forged his path from William & Mary’s computer lab to Nvidia, the world’s leading artificial intelligence computing company.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/07/31083833/wise-1260-360x240.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-07-31T08:41:21-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2359,7 +2359,7 @@
    "url": "https://www.jmu.edu/news/2026/07/30-internships-wbles.shtml",
    "summary": "JMU students take advantage of internships and other work-based learning experiences",
    "image_url": "https://www.jmu.edu/_images/news/2025/virginia-intern-day-lead-172x103.jpeg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-07-30T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2395,11 +2395,11 @@
    "url": "https://www.nsu.edu/News/Behold/Featured-Articles/2026/Justice-Through-Community",
    "summary": "Monique Gatling, founder and executive director of Virginia Pathways of Justice, is creating meaningful community-centered change. Founded in 2024, Virginia Pathways to Justice is a nonprofit organization dedicated to advancing equity, justice and democracy for communities of color throughout Virginia.",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/07/Monique-Gatling.jpg.jpg?ext=.jpg",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": "2026-07-27T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2419,11 +2419,11 @@
    "url": "https://www.nsu.edu/News/Behold/Featured-Articles/2026/Derrick-Gay-from-the-Field-to the-Forefront",
    "summary": "When Derrick Gay arrived at Norfolk State University in the early 1980s, he was not entirely sure what he wanted to do with his life. What he found there set the course for everything that followed. Today, Gay serves as President and CEO of Dominion Builders & Contracting, LLC,",
    "image_url": "https://www.nsu.edu/NSU/media/Newsroom/2026/07/Derrick-Gay-w-hardhat.jpg?ext=.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-07-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -2435,7 +2435,7 @@
    "published_at": "2026-07-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -2447,7 +2447,7 @@
    "published_at": "2026-07-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Norfolk State",
@@ -2459,7 +2459,7 @@
    "published_at": "2026-07-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2491,7 +2491,7 @@
    "url": "https://news.wm.edu/2026/07/21/reanimating-the-grateful-dead-renowned-tribute-band-to-play-at-wm/",
    "summary": "Dark Star Orchestra will perform one (four-hour) show at The Martha Wren Briggs Amphitheatre at Lake Matoaka in September.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/07/12175217/DarkStarOrchestra1260-360x250.jpg",
-   "category": "Around Campus",
+   "category": "Arts & Culture",
    "published_at": "2026-07-21T07:24:36-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2507,7 +2507,7 @@
    "published_at": "2026-07-21T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2515,7 +2515,7 @@
    "url": "https://news.wm.edu/2026/07/17/inside-the-world-cup/",
    "summary": "Jill Ellis ’88, L.H.D. ’16, P ’27 , former head coach of the United States Women’s National Team, is experiencing the tournament from a different perspective this year as FIFA’s chief football officer.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/07/16134246/Ellis_2-1-360x240.jpg",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": "2026-07-17T07:23:15-04:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2527,11 +2527,11 @@
    "url": "https://www.longwood.edu/news/2026/class-of-26-fun-five-maggie-chapin-26/",
    "summary": "Maggie will be attending Kansas State University to pursue a doctor of veterinary",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Maggie-Chapin4_edited.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-06-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2539,11 +2539,11 @@
    "url": "https://www.longwood.edu/news/2026/class-of-26-fun-five-thomas-richman-26/",
    "summary": "Thomas will be teaching 5th grade at New Kent Elementary School",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Thomas-Richman3_edited-640x800.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-06-11T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2551,11 +2551,11 @@
    "url": "https://www.longwood.edu/news/2026/class-of-25-fun-five-megan-gammon-26/",
    "summary": "Megan will be working as an advancement associate in the External Relations office at the University of Virginia",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Megan-Gammon_edited-640x958.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-06-09T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2563,11 +2563,11 @@
    "url": "https://www.longwood.edu/news/2026/class-of-25-fun-five-megan-brown-26/",
    "summary": "Megan will be working as a customer experience representative at J.B. Hunt Transport, Inc. in Richmond, Va., where she previously interned.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Megan-Brown_edited-640x800.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-06-04T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2575,11 +2575,11 @@
    "url": "https://www.longwood.edu/news/2026/class-of-26-fun-five-nicholas-duellman-26/",
    "summary": "Nicholas will be pursuing a Master’s of Science in fisheries and wildlife science at Virginia Tech",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Nicholas-Duellman_edited-640x833.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-06-04T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "JMU",
@@ -2623,7 +2623,7 @@
    "url": "https://www.jmu.edu/news/2026/05/01-phil-bigler-qa.shtml",
    "summary": "National Teacher of the Year Phil Bigler (’74, ’76M) reflects on education, history and the enduring legacy of James Madison.",
    "image_url": "https://www.jmu.edu/news/2026/04/phil_bigler_qa_lead-172x103.jpg",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": "2026-05-01T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -2707,11 +2707,11 @@
    "url": "https://www.longwood.edu/news/2026/destination-farmville/",
    "summary": "Farmville may be America’s oldest two-college town, but Lancer alumni are discovering that their old stomping ground has much more to offer than it did in their days on campus—no matter how long ago that was.",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/seniorweek_CV2022-274-1490x993.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2026-02-16T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2719,11 +2719,11 @@
    "url": "https://www.longwood.edu/news/2026/results-oriented/",
    "summary": "Goals become reality for Longwood's latest graduates",
    "image_url": "https://www.longwood.edu/media/top-tier/news/2026/Your-paragraph-text-1134x596.png",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": "2026-02-13T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -2731,11 +2731,11 @@
    "url": "https://news.wm.edu/2025/12/19/the-science-of-snowflakes/",
    "summary": "Two William & Mary professors describe the science behind these whimsical wintry emblems.",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2025/12/17110701/cover-photo-snowflake-1.jpg",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": "2025-12-19T08:22:13-05:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2747,7 +2747,7 @@
    "published_at": "2025-09-24T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Longwood",
@@ -2759,7 +2759,7 @@
    "published_at": "2025-09-04T00:00:00+00:00",
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2771,7 +2771,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2783,7 +2783,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2795,7 +2795,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2807,7 +2807,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2815,11 +2815,11 @@
    "url": "https://news.vcu.edu/article/class-of-2026-as-a-vcu-student-and-staff-member-mercedes-ingram-takes-public-health-personally",
    "summary": "",
    "image_url": "https://news.vcu.edu/image/f0383ade-ab59-4c5b-a628-8f5034ab9649/tn",
-   "category": "Health & Medicine",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2831,7 +2831,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2839,11 +2839,11 @@
    "url": "https://news.vcu.edu/article/meet-a-ram-from-curtain-call-to-last-call-courtney-white-brings-craft-to-her-local-brewery",
    "summary": "",
    "image_url": "https://news.vcu.edu/image/5ab5c0a1-a44e-412d-8011-cf5d71f185ec/tn",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "VCU",
@@ -2855,7 +2855,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -2863,11 +2863,11 @@
    "url": "https://news.vt.edu/articles/2026/12/focused-ultrasound-foundation-virginia-tech-research.html",
    "summary": "",
    "image_url": "https://news.vt.edu/content/news_vt_edu/en/articles/2026/12/focused-ultrasound-foundation-virginia-tech-research/_jcr_content/article-image.transform/s-medium/image.jpg",
-   "category": "Health & Medicine",
+   "category": "Research",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -2879,7 +2879,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -2891,7 +2891,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "Virginia Tech",
@@ -2899,11 +2899,11 @@
    "url": "https://news.vt.edu/articles/2026/12/corps-MilitaryBowlFlagCadets2026.html",
    "summary": "",
    "image_url": "https://news.vt.edu/content/dam/news_vt_edu/articles/2026/12/corps-MilitaryBowlflagcadets2026.jpg.transform/s-medium/image.jpg",
-   "category": "Athletics",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2915,7 +2915,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2923,11 +2923,11 @@
    "url": "https://news.virginia.edu/content/man-behind-thousands-uva-sports-stories-finally-gets-his-own",
    "summary": "Alumnus Jeff White, “one of the finest storytellers there is,” is retiring after decades of covering the Cavaliers.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/small/public/Header_JeffWhite_Athletics.jpg?itok=5Bnu4UTL",
-   "category": "Around Campus",
+   "category": "Athletics",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2935,11 +2935,11 @@
    "url": "https://news.virginia.edu/content/discovery-and-innovation-unlocking-history-one-index-card-time",
    "summary": "UVA researchers harnessed AI to transform millions of pieces of archival clues into a searchable database, opening new avenues for historical inquiry.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/small/public/Header_DI_AIArchival_URN.jpg?itok=wTXkZvYL",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2951,7 +2951,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2963,7 +2963,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2971,11 +2971,11 @@
    "url": "https://news.virginia.edu/content/giving-back-uva-employees-make-impact-close-home",
    "summary": "",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/medium/public/Header_GWYLUpdate_MMS.jpg?h=41f55a5b&itok=HkiKwWNk",
-   "category": "Community & Service",
+   "category": "Around Campus",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2983,11 +2983,11 @@
    "url": "https://news.virginia.edu/content/science-behind-6-7-and-what-goes-viral",
    "summary": "",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/large/public/Header_WhatGoesViral_MMS.jpg?itok=ogdqzsz3",
-   "category": "Around Campus",
+   "category": "Research",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -2999,7 +2999,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -3007,11 +3007,11 @@
    "url": "https://news.virginia.edu/content/after-college-football-career-unlike-any-other-he-prepares-one-final-kick",
    "summary": "Ahead of his last game wearing No. 41 for UVA, Will Bettridge reflects on his four years upholding D’Sean Perry’s legacy.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/large/public/Header_Bettridge_MR.jpg?itok=1FZmZbTs",
-   "category": "Athletics",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -3023,7 +3023,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -3031,11 +3031,11 @@
    "url": "https://news.wm.edu/2026/10/30/william-marys-2026-homecoming-reunion-weekend/",
    "summary": "",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/10/30151903/hoco-1260.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-12-28T19:16:27.234778+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -3247,7 +3247,7 @@
    "url": "https://news.virginia.edu/content/news-brief-uva-today-returns-regular-schedule",
    "summary": "As Lawn residents move in, UVA Today resumes weekday publishing and launches UVA This Week, a Friday roundup of stories, events and occasional features.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/small/public/Header_UVATChanges_LNG.jpg?itok=pj4qqvM3",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-13T15:38:19.491583+00:00",
@@ -3271,7 +3271,7 @@
    "url": "https://news.vcu.edu/article/91-of-vcu-community-members-feel-safe-on-campus-survey-finds",
    "summary": "",
    "image_url": "https://news.vcu.edu/image/a8e26c09-f722-4804-98d1-d81033791a76/tn",
-   "category": "Around Campus",
+   "category": "Community & Service",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-12T16:09:58.970512+00:00",
@@ -3283,7 +3283,7 @@
    "url": "https://news.vcu.edu/article/vcus-class-of-2030-to-move-in-this-weekend",
    "summary": "",
    "image_url": "https://news.vcu.edu/image/994ad191-9a6a-4757-82e6-93e9467de213/tn",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-12T16:09:58.970512+00:00",
@@ -3295,7 +3295,7 @@
    "url": "https://news.virginia.edu/content/three-years-no-1-classes-begin-get-know-vital-resource",
    "summary": "UVA Student Health and Wellness logged 151,000 visits last year and encourages students to start exploring its patient portal.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/large/public/Header_StudentHealth_MMS%26LNG%26UC.jpg?itok=VBT_TE-e",
-   "category": "Around Campus",
+   "category": "Health & Medicine",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-12T15:09:35.689055+00:00",
@@ -3307,7 +3307,7 @@
    "url": "https://news.virginia.edu/content/uva-names-committee-members-provost-search",
    "summary": "",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/medium/public/Header_Committee_MR.jpg?h=41f55a5b&itok=717yA0FF",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-12T15:09:35.689055+00:00",
@@ -3563,7 +3563,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "UVA",
@@ -3595,7 +3595,7 @@
    "url": "https://news.virginia.edu/content/suffering-brain-rot-course-offers-19th-century-cure",
    "summary": "A UVA summer course on “Walden” aims to tackle a contemporary problem.",
    "image_url": "https://news.virginia.edu/sites/default/files/styles/large/public/Header_BrainRot_MMS%26LNG%20%281%29.jpg?itok=jaBjkMtY",
-   "category": "Around Campus",
+   "category": "Academics",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
@@ -3623,7 +3623,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -3631,11 +3631,11 @@
    "url": "https://news.wm.edu/2026/04/15/2026-day-for-admitted-students/",
    "summary": "",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2026/04/15113819/2026-DFAS_1260x840_WMNewsFeature-200x200.png",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -3647,7 +3647,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -3659,7 +3659,7 @@
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",
@@ -3667,11 +3667,11 @@
    "url": "https://news.wm.edu/2025/10/24/celebrate-together-homecoming-2025/",
    "summary": "",
    "image_url": "https://wmit-news-prod.s3.amazonaws.com/wp-content/uploads/2025/10/24082837/1260x840_News-video-feature_HomecomingRecap_v01-200x200.jpg",
-   "category": "Around Campus",
+   "category": "Student Life",
    "published_at": null,
    "is_featured": false,
    "first_seen_at": "2026-08-11T19:58:38.540041+00:00",
-   "scraped_at": "2026-12-28T21:20:48+00:00"
+   "scraped_at": "2026-12-28T21:25:23+00:00"
   },
   {
    "institution": "William & Mary",

@@ -60,12 +60,21 @@ function formatDate(iso) {
   return isNaN(d) ? "" : d.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 }
 
+// The photo is layered over a colored tile with the school's name, so the tile
+// shows if the photo can't load (e.g. VCU's photos on VCU's own network, where
+// browsers block public sites from reaching the campus-internal address).
+function mediaStyle(story) {
+  const tile = `url('${placeholderImage(story.institution)}')`;
+  if (!story.image_url) return `background-image:${tile}`;
+  const photo = story.image_url.replace(/'/g, "%27").replace(/"/g, "%22").replace(/&/g, "&amp;");
+  return `background-image:url('${photo}'),${tile}`;
+}
+
 function storyCardHTML(story) {
-  const img = story.image_url || placeholderImage(story.institution);
   const date = formatDate(story.published_at);
   return `
     <a class="story-card" href="${story.url}" target="_blank" rel="noopener">
-      <div class="story-media" style="background-image:url('${img}')"></div>
+      <div class="story-media" style="${mediaStyle(story)}"></div>
       <div class="story-body">
         <h3>${escapeHTML(story.title)}</h3>
         ${story.summary ? `<p class="dek">${escapeHTML(truncate(story.summary, 130))}</p>` : ""}
@@ -86,11 +95,10 @@ function featuredEyebrow(story) {
 
 function featuredHTML(story) {
   if (!story) return "";
-  const img = story.image_url || placeholderImage(story.institution);
   const date = formatDate(story.published_at);
   return `
     <a class="featured-card" href="${story.url}" target="_blank" rel="noopener">
-      <div class="featured-media" style="background-image:url('${img}')"></div>
+      <div class="featured-media" style="${mediaStyle(story)}"></div>
       <div class="featured-body">
         <span class="eyebrow">${featuredEyebrow(story)}</span>
         <h2>${escapeHTML(story.title)}</h2>

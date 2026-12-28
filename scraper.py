@@ -39,23 +39,59 @@ CATEGORIES = [
     "Around Campus",
 ]
 
-_KEYWORD_MAP = [
-    (("athlet", "sport", "basketball", "football", "baseball", "soccer", "lacrosse"), "Athletics"),
-    (("health", "medic", "hospital", "clinical", "nursing", "patient"), "Health & Medicine"),
-    (("research", "discover", "innovat", "lab ", "laboratory", "study", "scien"), "Research"),
-    (("art", "culture", "music", "theatre", "theater", "museum", "film"), "Arts & Culture"),
-    (("student", "campus life", "housing", "orientation", "commencement", "graduat"), "Student Life"),
-    (("academic", "degree", "curriculum", "school of", "college of", "program", "faculty"), "Academics"),
-    (("communit", "outreach", "impact", "service", "volunteer", "partnership"), "Community & Service"),
+# Topic rules, checked in this order. A trailing * matches any ending, so
+# "athlet*" covers athlete, athletes and athletics; everything else must match
+# as a whole word or phrase (otherwise "art" would match "article").
+_TOPIC_RULES = [
+    ("Athletics", """athlet* sport sports basketball football baseball softball soccer
+        lacrosse volleyball swimming swimmer* wrestling wrestler* golf tennis ncaa coach
+        coaches championship championships|field hockey|cross country|track and field"""),
+    ("Health & Medicine", """health healthcare healthy medic* hospital* clinic clinics
+        clinical nurse nurses nursing patient patients cancer disease* surgeon* surgery
+        pharmac* dental dentist* therapy therapies therapeutic* vaccine* wellness
+        biomedical alzheimer* diabetes|well being"""),
+    ("Research", """research researcher* discover* innovat* laborator* lab labs study
+        studies scien* scientist* experiment* nasa quantum fusion archaeolog* fossil*
+        invention* patent patents"""),
+    ("Arts & Culture", """art arts artist* artistic cultur* music musical musician*
+        theatre theater museum* film films filmmaker* exhibit* gallery galleries orchestra
+        symphony concert concerts poet poets poetry novelist* author authors sculpt*
+        dance dancer* choir shakespeare literature literary"""),
+    ("Student Life", """student students cadet cadets commencement* graduat* orientation
+        housing dorm dorms freshman freshmen convocation homecoming rotc|campus life
+        |student life|class of|dean's list|study abroad|residence hall|move in"""),
+    ("Academics", """academic* degree degrees curriculum program programs faculty
+        professor* course courses classroom* minor scholar* dean provost accredit* teach*
+        lecture*|school of|college of"""),
+    ("Community & Service", """communit* outreach volunteer* partnership* partner partners
+        service nonprofit* donat* philanthrop* endow* gift"""),
 ]
 
 
+def _compile_rule(words):
+    # Phrases are separated by "|"; the first segment is a list of single words.
+    head, *phrases = " ".join(words.split()).split("|")
+    parts = [re.escape(w).replace(r"\*", r"\w*") for w in head.split() + [p.strip() for p in phrases]]
+    return re.compile(r"\b(?:" + "|".join(parts) + r")\b")
+
+
+_TOPIC_PATTERNS = [(topic, _compile_rule(words)) for topic, words in _TOPIC_RULES]
+
+
 def categorize(*texts):
-    """Map arbitrary site-provided category/title text onto CATEGORIES."""
-    blob = " ".join(t for t in texts if t).lower()
-    for keywords, category in _KEYWORD_MAP:
-        if any(re.search(r"\b" + re.escape(k.strip()) + r"\b", blob) for k in keywords):
-            return category
+    """Map a story onto CATEGORIES.
+
+    Pass texts from most to least trustworthy: the site's own topic label,
+    then the title, then the summary. The first text that matches any rule
+    decides, so a school's own "Athletics" label beats a stray word elsewhere.
+    """
+    for text in texts:
+        text = (text or "").lower().replace("\u2019", "'").replace("-", " ")
+        # "study abroad" is student life, not research.
+        text = text.replace("study abroad", "student life")
+        for topic, pattern in _TOPIC_PATTERNS:
+            if pattern.search(text):
+                return topic
     return "Around Campus"
 
 
@@ -132,7 +168,7 @@ def scrape_vcu():
             "url": url,
             "summary": summary,
             "image_url": image,
-            "category": categorize(raw_category, title),
+            "category": categorize(raw_category, title, summary),
             "raw_date": raw_date,
             "published_at": _parse_date(raw_date),
             "is_featured": is_featured,
@@ -189,7 +225,7 @@ def scrape_vt():
             "url": url,
             "summary": "",
             "image_url": image,
-            "category": categorize(topic_words, title),
+            "category": categorize(title, topic_words),
             "raw_date": raw_date,
             "published_at": _parse_date(raw_date),
             "is_featured": False,
@@ -236,7 +272,7 @@ def scrape_uva():
             "url": url,
             "summary": summary,
             "image_url": image,
-            "category": categorize(raw_category, title),
+            "category": categorize(raw_category, title, summary),
             "raw_date": "",
             "published_at": None,
             "is_featured": False,
@@ -275,14 +311,15 @@ def scrape_jmu():
         img_el = card.select_one("img.jmu-card-image")
         cat_el = card.select_one(".jmu-card-category")
         summary_el = card.select_one(".jmu-card-summary")
+        summary = _clean(summary_el.get_text()) if summary_el else ""
         raw_date = _jmu_date(url)
         stories.append({
             "institution": "JMU",
             "title": title,
             "url": url,
-            "summary": _clean(summary_el.get_text()) if summary_el else "",
+            "summary": summary,
             "image_url": urljoin(base, img_el["src"]) if img_el and img_el.get("src") else None,
-            "category": categorize(_clean(cat_el.get_text()) if cat_el else "", title),
+            "category": categorize(_clean(cat_el.get_text()) if cat_el else "", title, summary),
             "raw_date": raw_date,
             "published_at": _parse_date(raw_date),
             "is_featured": False,
@@ -364,7 +401,7 @@ def scrape_wm():
             "url": url,
             "summary": summary,
             "image_url": image,
-            "category": categorize(raw_category, title),
+            "category": categorize(raw_category, title, summary),
             "raw_date": raw_date,
             "published_at": published_at,
             "is_featured": False,
@@ -421,13 +458,14 @@ def _scrape_wp_rest(institution, base, per_page=20):
         raw_category = " ".join(_wp_text(t) for t in terms)
 
         date_gmt = post.get("date_gmt") or ""
+        summary = _wp_excerpt(post.get("excerpt", {}).get("rendered"))
         stories.append({
             "institution": institution,
             "title": title,
             "url": url,
-            "summary": _wp_excerpt(post.get("excerpt", {}).get("rendered")),
+            "summary": summary,
             "image_url": image,
-            "category": categorize(raw_category, title),
+            "category": categorize(raw_category, title, summary),
             "raw_date": date_gmt[:10],
             "published_at": _parse_date(date_gmt),
             "is_featured": False,
@@ -457,6 +495,7 @@ def scrape_cnu():
         image = urljoin(base, img_el["src"]) if img_el and img_el.get("src") else None
         desc_el = a.select_one("p.description")
         cat_el = a.select_one("p.category")
+        summary = _clean(desc_el.get_text()) if desc_el else ""
 
         m = re.search(r"/(\d{4})/(\d{2})/(\d{2})-", url)
         raw_date = "-".join(m.groups()) if m else ""
@@ -465,9 +504,9 @@ def scrape_cnu():
             "institution": "Christopher Newport",
             "title": title,
             "url": url,
-            "summary": _clean(desc_el.get_text()) if desc_el else "",
+            "summary": summary,
             "image_url": image,
-            "category": categorize(_clean(cat_el.get_text()) if cat_el else "", title),
+            "category": categorize(_clean(cat_el.get_text()) if cat_el else "", title, summary),
             "raw_date": raw_date,
             "published_at": _parse_date(raw_date),
             "is_featured": False,
