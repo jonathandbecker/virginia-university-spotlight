@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virginia University Spotlight</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%23123f43'/%3E%3Cpath d='M7 8h30L22 32z' fill='%23f2b632'/%3E%3Ccircle cx='22' cy='34' r='4.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#123f43"/><path d="M7 8h30L22 32z" fill="#f2b632"/><circle cx="22" cy="34" r="4.5" fill="#fff"/></svg>
+        <div>
+          <h1>Virginia University Spotlight</h1>
+          <p class="tagline">Stories from public universities across the Commonwealth</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap filter-bar" aria-label="Filters">
+    <div class="filter-group">
+      <label for="institution-select" class="filter-label">School</label>
+      <select id="institution-select">
+        <option value="">All schools</option>
+      </select>
+    </div>
+    <div class="filter-group" id="category-filters">
+      <span class="filter-label">Topic</span>
+    </div>
+    <div class="search-group">
+      <input type="search" id="search-input" placeholder="Search stories…" aria-label="Search stories">
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section id="featured-section" aria-label="Featured story"></section>
+
+    <section class="grid-section">
+      <div class="grid-heading">
+        <h2>Latest stories</h2>
+        <span id="result-count" class="result-count"></span>
+      </div>
+      <div id="story-grid" class="story-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>No stories match those filters yet.</p>
+      <button id="load-more-btn" class="load-more-btn" hidden>See more stories</button>
+    </section>
+  </main>
+
+  <section class="wrap subscribe-section" aria-label="Email subscription">
+    <div class="subscribe-card">
+      <div class="subscribe-copy">
+        <h2>Get the highlights, weekly</h2>
+        <p>One free email a week with standout stories from Virginia's public universities. Unsubscribe anytime.</p>
+      </div>
+      <form id="subscribe-form" class="subscribe-form">
+        <input type="email" id="subscribe-email" placeholder="you@example.com" aria-label="Email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <p id="subscribe-message" class="subscribe-message" hidden></p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>A prototype collecting stories shared by Virginia's 15 public four-year universities. Each one links to the university that published it, where you can read it in full.</p>
+      <div class="site-meta" id="site-meta"></div>
+    </div>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>

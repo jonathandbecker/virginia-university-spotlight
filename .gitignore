@@ -1,0 +1,9 @@
+# Local only. data/ holds the live app's database, including subscriber emails.
+data/
+*.db
+venv/
+__pycache__/
+*.log
+*_preview.html
+publish/site/
+.env
