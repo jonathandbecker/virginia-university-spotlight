@@ -3,6 +3,8 @@ import secrets
 import sqlite3
 from datetime import datetime, timezone
 
+from featured import pick_featured
+
 DB_PATH = os.path.join(os.path.dirname(__file__), "data", "news.db")
 
 SCHEMA = """
@@ -124,9 +126,9 @@ def query_stories(institution=None, category=None, q=None, exclude_url=None, lim
 def get_featured(institution=None, category=None, q=None):
     """Pick a featured story honoring the current filters.
 
-    Prefers the editorially-flagged story if it happens to fall within the
-    filtered set; otherwise falls back to the most recently-seen matching
-    story, so switching to e.g. the Research tag surfaces a Research story.
+    With no filters, schools take turns (see featured.py). With one school
+    selected, prefer the story that school itself features. Otherwise use the
+    newest matching story.
     """
     conn = get_conn()
     clauses = []
@@ -142,12 +144,18 @@ def get_featured(institution=None, category=None, q=None):
         params.extend([f"%{q}%", f"%{q}%"])
     filter_sql = " AND ".join(clauses)
 
+    if not clauses:
+        turn = pick_featured([dict(r) for r in conn.execute("SELECT * FROM stories")])
+        if turn:
+            conn.close()
+            return turn
+
     featured_where = "is_featured = 1" + (f" AND {filter_sql}" if filter_sql else "")
     row = conn.execute(
         f"SELECT * FROM stories WHERE {featured_where} ORDER BY scraped_at DESC LIMIT 1", params
     ).fetchone()
 
-    if not row:
+    if not row or not institution:
         fallback_where = f"WHERE {filter_sql}" if filter_sql else ""
         row = conn.execute(
             f"SELECT * FROM stories {fallback_where} {ORDER_BY_RECENCY} LIMIT 1", params

@@ -130,8 +130,14 @@ function matching() {
   );
 }
 
+// Homepage: the school whose turn it is (chosen in featured.py). One school
+// selected: that school's own featured story. Otherwise: the newest match.
 function pickFeatured(list) {
-  const flagged = list.filter((s) => s.is_featured);
+  if (!state.institution && !state.category && !state.q) {
+    const turn = list.find((s) => s.url === SNAPSHOT_META.featured_url);
+    if (turn) return turn;
+  }
+  const flagged = state.institution ? list.filter((s) => s.is_featured) : [];
   if (flagged.length) {
     return flagged.reduce((a, b) => (b.scraped_at > a.scraped_at ? b : a));
   }

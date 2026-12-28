@@ -20,6 +20,7 @@ STORE = HERE / "stories.json"
 OUT = HERE / "site" / "index.html"
 sys.path.insert(0, str(ROOT))
 
+from featured import pick_featured  # noqa: E402
 from scraper import CATEGORIES, SCRAPERS, scrape_all  # noqa: E402
 
 MAX_PER_SCHOOL = 60
@@ -100,6 +101,8 @@ def build(store):
                for s in newest_first(store["stories"])]
     meta = {"institutions": sorted({s["institution"] for s in stories}),
             "all_categories": CATEGORIES, "total_stories": len(stories)}
+    top = pick_featured(store["stories"])
+    meta["featured_url"] = top["url"] if top else None
 
     # No signup on the public site: there is no server to store addresses.
     start = html.index('  <section class="wrap subscribe-section"')
@@ -112,7 +115,8 @@ def build(store):
                 f"const SNAPSHOT_TIME = {js(store['updated_at'])};\n{app}\n</script>")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
-    print(f"Built {OUT.name}: {len(stories)} stories, {len(meta['institutions'])} schools")
+    print(f"Built {OUT.name}: {len(stories)} stories, {len(meta['institutions'])} schools; "
+          f"featuring {top['institution'] if top else 'the newest story'}")
 
 
 if __name__ == "__main__":

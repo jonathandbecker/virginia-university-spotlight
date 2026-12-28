@@ -184,12 +184,6 @@ somewhere to plug in.
 
 - Topics come from each school's own label when it has one, then from keywords in
   the title and summary (`_TOPIC_RULES` in `scraper.py`), so some are mis-tagged.
-- The featured story reacts to the current school/topic/search filters (see
-  `db.get_featured`), preferring an editorially-flagged story within the
-  filtered set and falling back to the most recent match (see Date handling
-  above). Only VCU's homepage currently exposes an explicit "this is our
-  featured story" slot; every other school's featured pick is just "most
-  recent in this filter."
 - Some sites omit a charset in their `Content-Type` header,
   which makes `requests` default to ISO-8859-1 and mangle curly
   quotes/dashes. `scraper._get()` now sniffs the real encoding instead of
@@ -203,6 +197,14 @@ somewhere to plug in.
   those cards just show title + institution + category, no dek text).
 - UVA's homepage exposes no publish date at all, so its stories always sort
   after every dated story from the other fourteen schools.
+
+## Featured story rotation
+
+`featured.py` gives each of the 15 schools a 12-hour turn in the homepage's
+top spot, so a full cycle takes seven and a half days. A school with no story
+and photo from the last 30 days is skipped. With a topic or search active, the
+newest match is featured instead; with one school selected, that school's own
+featured story is, if its site marks one (only VCU's does).
 
 ## Publishing the self-updating public site
 
