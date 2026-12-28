@@ -7,6 +7,7 @@ from flask import Flask, jsonify, request, send_from_directory
 
 import db
 from scraper import scrape_all, CATEGORIES
+from search import add_search_words
 
 REFRESH_INTERVAL_SECONDS = 30 * 60  # re-scrape every 30 minutes
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -23,6 +24,9 @@ def refresh_now():
         stories, errors = scrape_all()
         new_count, updated_count = db.upsert_stories(stories)
         _last_refresh_errors = errors
+        unread = db.stories_without_search_words()
+        add_search_words(unread)
+        db.save_search_words(unread)
         return {"scraped": len(stories), "new": new_count, "updated": updated_count, "errors": errors}
 
 

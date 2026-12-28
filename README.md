@@ -206,6 +206,16 @@ and photo from the last 30 days is skipped. With a topic or search active, the
 newest match is featured instead; with one school selected, that school's own
 featured story is, if its site marks one (only VCU's does).
 
+## Search
+
+`search.py` visits each article page once and saves the words it repeats
+(`search_words`: an alphabetical list, never the article's text). A search must
+match every word typed, in the headline, school, summary or that list, and
+headline matches rank first. `ALIASES` treats different names for one thing as
+the same ("AI" and "artificial intelligence", "UVA" and "University of
+Virginia"); add more there. `publish/app.js` repeats the matching rules in
+JavaScript, so change both together.
+
 ## Publishing the self-updating public site
 
 `publish/build_site.py` scrapes every school, merges the results into

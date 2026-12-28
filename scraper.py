@@ -4,8 +4,9 @@ Scrapers for pilot institution news homepages.
 Each scrape_* function fetches the public news homepage and pulls out a
 lightweight record per story: title, link, image, short summary, a raw
 category label from the site itself, and a best-effort published date.
-Only metadata + short original excerpts are stored -- never full article
-text -- and every card links back to the original source.
+Only metadata + short original excerpts are stored, plus a word list per story
+for search (see search.py) -- never full article text -- and every card links
+back to the original source.
 """
 import re
 import time

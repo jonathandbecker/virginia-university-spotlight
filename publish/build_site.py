@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT))
 
 from featured import pick_featured  # noqa: E402
 from scraper import CATEGORIES, SCRAPERS, scrape_all  # noqa: E402
+from search import ALIASES, STOPWORDS, add_search_words  # noqa: E402
 
 MAX_PER_SCHOOL = 60
 MIN_SCHOOLS_OK = 8  # below this, assume a wider problem and leave the live site alone
@@ -70,6 +71,7 @@ def update(store):
         row["image_url"] = row["image_url"] or old.get("image_url")
         row["first_seen_at"] = old.get("first_seen_at", now)
         row["scraped_at"] = now
+        row["search_words"] = old.get("search_words")
         known[s["url"]] = row
 
     kept, per_school = [], {}
@@ -78,6 +80,9 @@ def update(store):
         if s["institution"] in SCRAPERS and n < MAX_PER_SCHOOL:
             per_school[s["institution"]] = n + 1
             kept.append(s)
+    unread = add_search_words(kept)
+    if unread:
+        print(f"  {unread} article pages could not be read for search; will retry next time")
     return {"updated_at": now, "stories": kept}
 
 
@@ -101,6 +106,7 @@ def build(store):
                for s in newest_first(store["stories"])]
     meta = {"institutions": sorted({s["institution"] for s in stories}),
             "all_categories": CATEGORIES, "total_stories": len(stories)}
+    meta["search_aliases"], meta["search_stopwords"] = ALIASES, STOPWORDS
     top = pick_featured(store["stories"])
     meta["featured_url"] = top["url"] if top else None
 

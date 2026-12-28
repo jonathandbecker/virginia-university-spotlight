@@ -87,6 +87,7 @@ function storyCardHTML(story) {
 }
 
 function featuredEyebrow(story) {
+  if (state.q) return `Best match · ${story.institution}`;
   if (state.category && state.institution) return `Top ${state.category} story · ${state.institution}`;
   if (state.category) return `Top story · ${state.category}`;
   if (state.institution) return `Featured · ${state.institution}`;
@@ -179,6 +180,7 @@ let currentFeaturedUrl = null;
 let gridOffset = 0;
 
 async function loadFeatured() {
+  document.getElementById("grid-heading").textContent = state.q ? "More matches" : "Latest stories";
   const res = await fetch(`/api/stories/featured?${filterParams().toString()}`);
   const story = await res.json();
   currentFeaturedUrl = story ? story.url : null;
@@ -206,7 +208,7 @@ async function loadStories(reset = true) {
 
   const shown = els.storyGrid.children.length;
   els.resultCount.textContent = `Showing ${shown} ${shown === 1 ? "story" : "stories"}`;
-  els.emptyState.hidden = shown !== 0;
+  els.emptyState.hidden = shown !== 0 || !!currentFeaturedUrl;
   els.loadMoreBtn.hidden = stories.length < PAGE_SIZE;
 }
 

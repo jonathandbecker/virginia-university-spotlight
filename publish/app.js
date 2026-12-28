@@ -88,6 +88,7 @@ function storyCardHTML(story) {
 }
 
 function featuredEyebrow(story) {
+  if (state.q) return `Best match · ${story.institution}`;
   if (state.category && state.institution) return `Top ${state.category} story · ${state.institution}`;
   if (state.category) return `Top story · ${state.category}`;
   if (state.institution) return `Featured · ${state.institution}`;
@@ -117,27 +118,97 @@ function chip(label, active, onClick) {
   return btn;
 }
 
+/* ---- search: the same rules as search.py; keep the two in step ---- */
+
+const STOP = new Set(SNAPSHOT_META.search_stopwords);
+const ALIASES = SNAPSHOT_META.search_aliases;
+
+function normalize(text) {
+  return (text || "").toLowerCase().replace(/\u2019/g, "'")
+    .normalize("NFD").replace(/\p{M}/gu, "")
+    .replace(/'s\b/g, "").replace(/'/g, "")
+    .replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function storyWords(text) {
+  let padded = ` ${normalize(text)} `;
+  for (const [phrase, short] of ALIASES) {
+    const keep = short === "uvawise" ? "wise" : phrase;
+    if (padded.includes(` ${phrase} `)) padded = padded.replaceAll(` ${phrase} `, ` ${keep} ${short} `);
+  }
+  return padded.split(" ").filter(Boolean);
+}
+
+function queryWords(query) {
+  let padded = ` ${normalize(query)} `;
+  for (const [phrase, short] of ALIASES) padded = padded.replaceAll(` ${phrase} `, ` ${short} `);
+  const words = padded.split(" ").filter(Boolean);
+  const useful = words.filter((w) => !STOP.has(w));
+  return useful.length ? useful : words;
+}
+
+function stem(word) {
+  if (word.length > 6 && word.endsWith("ing")) word = word.slice(0, -3);
+  else if (word.length > 4 && word.endsWith("ies")) word = word.slice(0, -3) + "y";
+  else if (word.length > 3 && word.endsWith("s") && !word.endsWith("ss")) word = word.slice(0, -1);
+  return word.length > 4 && word.endsWith("e") ? word.slice(0, -1) : word;
+}
+
+// Short words must match whole ("art" is not "article"); longer ones may be
+// the beginning of a word, which also keeps results steady while typing.
+function hit(wanted, words) {
+  const root = stem(wanted);
+  return words.some((w) => stem(w) === root || (wanted.length >= 4 && w.startsWith(wanted)));
+}
+
+const SEARCH_INDEX = new Map(SNAPSHOT_STORIES.map((s) => {
+  const title = storyWords(s.title);
+  const summary = storyWords(s.summary);
+  return [s.url, {
+    fields: [[4, title], [3, storyWords(s.institution)], [2, summary],
+      [1, (s.search_words || "").split(" ").filter(Boolean)]],
+    near: ` ${title.join(" ")} | ${summary.join(" ")} `,
+  }];
+}));
+
+// Stories matching every query word, best first; ties keep their order.
+function rank(stories, query) {
+  const wanted = queryWords(query);
+  if (!wanted.length) return stories;
+  const phrase = ` ${wanted.join(" ")} `;
+  const scored = [];
+  for (const s of stories) {
+    const { fields, near } = SEARCH_INDEX.get(s.url);
+    let total = wanted.length > 1 && near.includes(phrase) ? 3 : 0;
+    const all = wanted.every((w) => {
+      const best = fields.find(([, words]) => hit(w, words));
+      if (best) total += best[0];
+      return !!best;
+    });
+    if (all) scored.push([total, s]);
+  }
+  return scored.sort((a, b) => b[0] - a[0]).map(([, s]) => s);
+}
+
 /* ---- client-side equivalents of the backend queries ---- */
 
 // SNAPSHOT_STORIES is already sorted by the backend's recency order
 // (dated stories first, newest first; undated stories last).
 function matching() {
-  const q = state.q.toLowerCase();
-  return SNAPSHOT_STORIES.filter((s) =>
+  const list = SNAPSHOT_STORIES.filter((s) =>
     (!state.institution || s.institution === state.institution) &&
-    (!state.category || s.category === state.category) &&
-    (!q || s.title.toLowerCase().includes(q) || (s.summary || "").toLowerCase().includes(q))
-  );
+    (!state.category || s.category === state.category));
+  return state.q ? rank(list, state.q) : list;
 }
 
 // Homepage: the school whose turn it is (chosen in featured.py). One school
-// selected: that school's own featured story. Otherwise: the newest match.
+// selected: that school's own featured story. Topic: the newest. Search: the best.
 function pickFeatured(list) {
   if (!state.institution && !state.category && !state.q) {
     const turn = list.find((s) => s.url === SNAPSHOT_META.featured_url);
     if (turn) return turn;
   }
-  const flagged = state.institution ? list.filter((s) => s.is_featured) : [];
+  const flagged = state.institution && !state.q ? list.filter((s) => s.is_featured) : [];
   if (flagged.length) {
     return flagged.reduce((a, b) => (b.scraped_at > a.scraped_at ? b : a));
   }
@@ -183,6 +254,7 @@ function showMore(reset) {
 
 let featured = null;
 function refresh() {
+  document.getElementById("grid-heading").textContent = state.q ? "More matches" : "Latest stories";
   const list = matching();
   featured = pickFeatured(list);
   els.featuredSection.innerHTML = featuredHTML(featured);

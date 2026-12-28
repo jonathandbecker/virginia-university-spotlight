@@ -4,6 +4,7 @@ import sqlite3
 from datetime import datetime, timezone
 
 from featured import pick_featured
+from search import rank
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "data", "news.db")
 
@@ -56,6 +57,8 @@ def init_db():
     columns = {row[1] for row in conn.execute("PRAGMA table_info(stories)").fetchall()}
     if "published_at" not in columns:
         conn.execute("ALTER TABLE stories ADD COLUMN published_at TEXT")
+    if "search_words" not in columns:
+        conn.execute("ALTER TABLE stories ADD COLUMN search_words TEXT")
     conn.commit()
     conn.close()
 
@@ -99,6 +102,21 @@ def upsert_stories(stories):
     return new_count, updated_count
 
 
+def stories_without_search_words():
+    conn = get_conn()
+    rows = conn.execute("SELECT url, institution, search_words FROM stories WHERE search_words IS NULL").fetchall()
+    conn.close()
+    return [dict(r) for r in rows]
+
+
+def save_search_words(stories):
+    conn = get_conn()
+    conn.executemany("UPDATE stories SET search_words = ? WHERE url = ?",
+                     [(s["search_words"], s["url"]) for s in stories if s["search_words"] is not None])
+    conn.commit()
+    conn.close()
+
+
 def query_stories(institution=None, category=None, q=None, exclude_url=None, limit=100, offset=0):
     conn = get_conn()
     clauses = []
@@ -109,27 +127,27 @@ def query_stories(institution=None, category=None, q=None, exclude_url=None, lim
     if category:
         clauses.append("category = ?")
         params.append(category)
-    if q:
-        clauses.append("(title LIKE ? OR summary LIKE ?)")
-        params.extend([f"%{q}%", f"%{q}%"])
     if exclude_url:
         clauses.append("url != ?")
         params.append(exclude_url)
     where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-    sql = f"SELECT * FROM stories {where} {ORDER_BY_RECENCY} LIMIT ? OFFSET ?"
-    params.extend([limit, offset])
-    rows = conn.execute(sql, params).fetchall()
+    rows = conn.execute(f"SELECT * FROM stories {where} {ORDER_BY_RECENCY}", params).fetchall()
     conn.close()
-    return [dict(r) for r in rows]
+    stories = [dict(r) for r in rows]
+    if q:
+        stories = rank(stories, q)
+    return stories[offset:offset + limit]
 
 
 def get_featured(institution=None, category=None, q=None):
     """Pick a featured story honoring the current filters.
 
     With no filters, schools take turns (see featured.py). With one school
-    selected, prefer the story that school itself features. Otherwise use the
-    newest matching story.
+    selected, prefer the story that school itself features. For a topic, use
+    the newest story; for a search, the best match.
     """
+    if q:
+        return next(iter(query_stories(institution, category, q, limit=1)), None)
     conn = get_conn()
     clauses = []
     params = []
@@ -139,9 +157,6 @@ def get_featured(institution=None, category=None, q=None):
     if category:
         clauses.append("category = ?")
         params.append(category)
-    if q:
-        clauses.append("(title LIKE ? OR summary LIKE ?)")
-        params.extend([f"%{q}%", f"%{q}%"])
     filter_sql = " AND ".join(clauses)
 
     if not clauses:
